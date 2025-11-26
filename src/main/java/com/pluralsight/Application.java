@@ -10,10 +10,10 @@ public class Application {
         int age = scanner.nextInt();
 
         if (age < 18) {
-            System.out.println("You are a minor");
+            System.out.println("You are a minor!");
         }
         else {
-            System.out.println("You are an adult");
+            System.out.println("You are an adult!");
         }
     }
 }
